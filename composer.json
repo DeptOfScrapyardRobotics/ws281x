@@ -48,10 +48,7 @@
     "autoload-dev": {
         "psr-4": {
             "DeptOfScrapyardRobotics\\Displays\\WS281x\\Tests\\": "tests/"
-        },
-        "files": [
-            "tests/Support/helpers.php"
-        ]
+        }
     },
     "extra": {
         "branch-alias": {

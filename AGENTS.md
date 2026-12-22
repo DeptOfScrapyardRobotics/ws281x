@@ -34,6 +34,6 @@ Do **not** create `.okf` folders under `src/*` — knowledge for this package li
 vendor/bin/pest            # a recording fake bus; no hardware
 ```
 
-Run it as `.okf/runbooks/testing.md` describes, under NTS and ZTS PHP before every commit; CI runs it on Ubuntu and macOS, PHP 8.4 to 8.6, NTS and ZTS. Suites stay hardware-free: lights are for scratch smoke scripts, never committed and never in `tests/`. `.okf/runbooks/hardware-smoke.md` has the script's shape.
+Run it as `.okf/runbooks/testing.md` describes, under PHP 8.4, 8.5 and 8.6 before every commit, in a fresh copy installed from Packagist only, as CI installs it. CI runs those three on Ubuntu 24.04 and nothing else: the suite talks to a fake bus, so another system or a thread-safe build proves nothing about the lights. Suites stay hardware-free: lights are for scratch smoke scripts, never committed and never in `tests/`. `.okf/runbooks/hardware-smoke.md` has the script's shape.
 
 Hardware truth: the 4 WS2812 case lights of a Pironman 5 Max on `pi5`, spidev0.0, driver `native`, watched on 2026-12-20 with the defaults. That Pi's kernel `mipi-dbi-spi` display overlay shares the bus's data-out pin: it must be off while the lights are driven. A 32×8 serpentine-column matrix on the same Pi and bus was watched the same day, at brightness 32. A color, an order or a shape is proven only when someone watched the lights show it.

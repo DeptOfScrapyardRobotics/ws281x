@@ -1,5 +1,9 @@
 # dept-of-scrapyard-robotics/ws281x Update Log
 
+## 2026-12-22
+* **Update**: [testing](/runbooks/testing.md), AGENTS — CI takes the shape the published packages share: Ubuntu 24.04, PHP 8.4 to 8.6, branch pushes only, superseded runs cancelled, and a push to `main` reuses the development branch's green run of the same commit. The test helpers moved from `tests/Support/helpers.php` into `tests/Pest.php`, where the sibling packages keep theirs.
+* **Verified**: 163 passed, 1 skipped (the test of ext-posi's absence) on PHP 8.4, 8.5 and 8.6, each in a fresh copy installed from Packagist, with ext-posi loaded.
+
 ## 2026-12-20
 * **Verified**: 163 passed, 1 skipped (the test of ext-posi's absence) on Homebrew PHP 8.4, 8.5 and 8.6, each NTS and ZTS, with ext-posi loaded, against `gpio/contracts` from the framework's working tree versioned 0.12.2. CI installs ext-posi on Ubuntu and macOS ([testing](/runbooks/testing.md)).
 * **Version**: 0.12.0 made ready to publish. `gpio/contracts` ^0.12.2: `BGR888` was committed to the framework after 0.12.1, so 0.12.2 is the first release that loads this package; until it is on Packagist, Composer cannot install this package and CI fails. README requirements name it and ext-posi; README, index and testing runbook name `BGR888` and `TransmitsFromMemory` where they still said otherwise.

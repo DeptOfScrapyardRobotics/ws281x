@@ -20,7 +20,7 @@ Read this index first, open only concepts task needs. Every concept `status: dra
 
 # Runbooks
 
-* [Testing](runbooks/testing.md) - the suite on PHP 8.4 to 8.6, NTS and ZTS, what it needs from the framework, and the CI workflow.
+* [Testing](runbooks/testing.md) - the suite on PHP 8.4 to 8.6, what it needs from the framework, and the CI workflow.
 * [Hardware smoke](runbooks/hardware-smoke.md) - a scratch script booted through the real provider, and what to watch the lights do.
 
 # Log
